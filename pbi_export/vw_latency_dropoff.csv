@@ -1,0 +1,6 @@
+bucket_order,latency_bucket,request_count,abandoned_requests,abandonment_rate_pct,avg_latency_ms
+1,< 2000ms,17781,1030,5.79,1695.7
+2,2000 - 3500ms,152889,9143,5.98,2876.2
+3,3500 - 4500ms,91285,9129,10.00,3928.0
+4,4500 - 6000ms,32267,5391,16.71,4993.6
+5,> 6000ms,4278,1369,32.00,6720.1

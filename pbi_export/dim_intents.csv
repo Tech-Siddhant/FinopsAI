@@ -1,0 +1,6 @@
+intent_id,intent_name,risk_level,routing_eligible,human_ticket_cost_usd
+int_faq,Account_FAQ,Low,t,4.50
+int_api,API_Integration,Medium,t,12.00
+int_bill,Billing_Invoice,Medium,t,6.50
+int_kyc,KYC_Verification,High,f,15.00
+int_disp,Dispute_Chargeback,High,f,22.00

@@ -1,0 +1,4 @@
+log_id,check_name,rows_flagged,severity,checked_at
+1,duplicate_request_id,2400,WARNING,2026-12-09 20:36:02.80593
+2,null_latency_504_timeout,1509,INFO,2026-12-09 20:36:02.80593
+3,unmapped_model_id,607,ERROR,2026-12-09 20:36:02.80593

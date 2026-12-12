@@ -1,0 +1,12 @@
+intent_name,risk_level,routing_eligible,model_tier,request_count,pct_of_intent_requests,total_api_cost_usd,compliance_flag_rate_pct
+Account_FAQ,Low,t,Frontier,65521,65.06,212.21,0.23
+API_Integration,Medium,t,Mid,73937,74.98,211.83,0.18
+API_Integration,Medium,t,Frontier,24667,25.02,148.13,0.24
+KYC_Verification,High,f,Frontier,31923,99.85,139.97,2.04
+Dispute_Chargeback,High,f,Frontier,26128,99.78,117.61,2.39
+Billing_Invoice,Medium,t,Mid,36206,85.14,37.49,0.24
+Account_FAQ,Low,t,Small,34974,34.73,24.91,0.19
+Billing_Invoice,Medium,t,Small,6319,14.86,6.85,0.30
+Account_FAQ,Low,t,Mid,221,0.22,0.53,0.45
+Dispute_Chargeback,High,f,Mid,57,0.22,0.26,1.75
+KYC_Verification,High,f,Mid,47,0.15,0.21,0.00
