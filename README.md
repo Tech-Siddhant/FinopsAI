@@ -1,7 +1,25 @@
-# FinOpsAI
+<div align="center">
 
-> Cost, quality, and compliance analytics for a B2B FinTech AI support copilot—built with PostgreSQL, Python, and Power BI.  
-> *50-Query Gemini Benchmark • Audited 302.4k ETL • PostgreSQL Star Schema • 4 Analytical Views • Hypothesis Testing (`scipy` / `statsmodels`) • 3-Page Power BI What-If Simulator*
+<img src="docs/finopsai_banner.png" alt="FinOpsAI Banner" width="100%" />
+
+<br />
+
+**FinTech AI support & dispute copilot analytics, PostgreSQL star-schema warehousing, statistical A/B validation, and a Power BI What-If routing simulator.**
+
+50-Query Gemini Calibration • 3-Rule Data Quality Audit • PostgreSQL Star Schema • 4 Analytical Views • 3-Page Power BI Dashboard • Hypothesis Testing (`71.51%` Deflection)
+
+<br />
+
+<img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white" alt="Python 3.12+" />
+<img src="https://img.shields.io/badge/PostgreSQL-Star%20Schema-336791?logo=postgresql&logoColor=white" alt="PostgreSQL Star Schema" />
+<img src="https://img.shields.io/badge/Power%20BI-What--If%20Simulator-F2C811?logo=powerbi&logoColor=black" alt="Power BI What-If Simulator" />
+<img src="https://img.shields.io/badge/SciPy-A%2FB%20Audit-8CAAE6?logo=scipy&logoColor=white" alt="SciPy A/B Audit" />
+<img src="https://img.shields.io/badge/Data%20Quality-4%2C516%20Logged-2EA44F" alt="Data Quality Logged" />
+<img src="https://img.shields.io/badge/License-MIT-0969DA" alt="MIT License" />
+
+</div>
+
+---
 
 ---
 
@@ -40,19 +58,35 @@ Rather than cleaning silently in pandas, every defect found between staging and 
 The workbook (`powerbi/finops-ai.pbix`) connects to the exported star schema and views, with custom DAX measures (`ADDCOLUMNS(VALUES(...))` session rollups and `PERCENTILEX.INC`) reconciled to the cent against PostgreSQL.
 
 ### 1. Executive FinOps Overview
-Monthly API spend vs. session deflection (`71.51%`), Net AI Support Margin (`-365.25%`) by plan tier, and spend split across workflows and model tiers.
 
 <img src="powerbi/screenshots/page1.png" alt="Executive FinOps Overview" width="100%" />
 
+Built for Finance and Product leadership to review overall copilot health in under 30 seconds.
+* **Top KPI Strip & Slicers:** Tracks Total API Spend, Session Deflection Rate (`71.51%`), Net AI Support Margin (`-365.25%`), and Latency SLA Compliance (`<= 3,500 ms`), filterable by month and merchant `plan_tier`.
+* **Monthly Spend vs. Deflection Trend:** Plots monthly API spend bars against session deflection rate to spot whether cost reductions come at the expense of resolution quality.
+* **Margin by Plan Tier & Spend by Workflow:** Highlights the sharp profitability gap between `Enterprise`/`Growth` and `Starter` tiers, alongside a stacked breakdown showing how much `Frontier` spend is consumed by low-risk `Account_FAQ` traffic.
+
+
 ### 2. Quality & Prompt Regression Audit
-Post-`2026-09-01` A/B matrix comparing `Prompt_v2.2` vs. `Prompt_v2.3`, latency bucket abandonment (`vw_latency_dropoff`), `P50`/`P95`/`P99` trends against the `3,500 ms` SLA, and the live `data_quality_log` audit table.
 
 <img src="powerbi/screenshots/page2.png" alt="Quality & Prompt Regression Audit" width="100%" />
 
+Built for Engineering and Risk & Compliance teams to evaluate prompt releases and latency SLAs without relying on misleading averages.
+* **Prompt A/B Comparison Matrix (`date_id >= 20260901`):** Compares `Prompt_v2.2` (Control) vs. `Prompt_v2.3` (Treatment) across every workflow on volume, P95 latency, and compliance-flag rate—making the `Dispute_Chargeback` regression immediately visible.
+* **Latency Abandonment Cliff (`vw_latency_dropoff`):** Plots user abandonment rate across five ordered speed buckets (`< 2000ms` through `> 6000ms`), visually isolating the flat `~6%` zone under `3.5s` and the sharp drop-off past `4.5s`.
+* **P50 / P95 / P99 Trend & ETL Audit Log:** Tracks tail latency against the `3,500 ms` SLA line and displays the live `data_quality_log` table (`2,400` duplicates, `1,509` 504-timeouts, `607` unmapped keys) for full audit transparency.
+
+
 ### 3. What-If Model Routing Simulator
-Interactive `FAQ Routing %` parameter slider (`0%`–`100%`) recalculating current vs. simulated Frontier spend and annualized savings in real time, paired with a table of negative-margin Starter merchants.
 
 <img src="powerbi/screenshots/page3.png" alt="What-If Model Routing Simulator" width="100%" />
+
+An interactive decision page for Finance and Engineering to test cost-saving policies before touching production routing rules.
+* **Dynamic `FAQ Routing %` Slider (`0%`–`100%`):** Lets stakeholders shift eligible `Account_FAQ` traffic from `Frontier` to `Small` models in 5% increments while dynamically recalculating Current Frontier Spend, Simulated Spend, and Projected Annual Savings (`× 2` annualized from the 6-month window).
+* **Current vs. Simulated Spend Comparison:** Visually contrasts baseline vs. post-routing spend as the slider moves.
+* **Starter-Tier Margin Bleeder Watchlist (`vw_merchant_margin`):** Filters directly to negative-margin `$29/mo` Starter merchants sorted by worst dollar loss, isolating the ~4% automated retry-loop cohort driving tier bleed.
+
+
 
 ---
 
