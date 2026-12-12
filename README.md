@@ -42,17 +42,17 @@ The workbook (`powerbi/finops-ai.pbix`) connects to the exported star schema and
 ### 1. Executive FinOps Overview
 Monthly API spend vs. session deflection (`71.51%`), Net AI Support Margin (`-365.25%`) by plan tier, and spend split across workflows and model tiers.
 
-[powerbi/screenshots/page1.png]
+<img src="powerbi/screenshots/page1.png" alt="Executive FinOps Overview" width="100%" />
 
 ### 2. Quality & Prompt Regression Audit
 Post-`2026-09-01` A/B matrix comparing `Prompt_v2.2` vs. `Prompt_v2.3`, latency bucket abandonment (`vw_latency_dropoff`), `P50`/`P95`/`P99` trends against the `3,500 ms` SLA, and the live `data_quality_log` audit table.
 
-[powerbi/screenshots/page2.png]
+<img src="powerbi/screenshots/page2.png" alt="Quality & Prompt Regression Audit" width="100%" />
 
 ### 3. What-If Model Routing Simulator
 Interactive `FAQ Routing %` parameter slider (`0%`–`100%`) recalculating current vs. simulated Frontier spend and annualized savings in real time, paired with a table of negative-margin Starter merchants.
 
-[powerbi/screenshots/page3.png]
+<img src="powerbi/screenshots/page3.png" alt="What-If Model Routing Simulator" width="100%" />
 
 ---
 
